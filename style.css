@@ -51,11 +51,7 @@ a { color: inherit; }
 }
 .topbar__in { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; }
-.brand__mark {
-  display: grid; place-items: center; width: 36px; height: 36px; flex: none;
-  background: var(--brand); color: #fff; border-radius: 10px;
-  font-weight: 700; font-size: .8rem; letter-spacing: -.02em;
-}
+.brand__logo { width: 40px; height: 40px; flex: none; display: block; }
 .brand__name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .topbar__actions { display: flex; align-items: center; gap: 8px; flex: none; }
 .btn-lang {
@@ -204,7 +200,7 @@ input:focus, select:focus { outline: none; border-color: var(--brand); box-shado
 /* Footer */
 .footer { background: var(--pale); color: var(--muted); border-top: 1px solid var(--pale-line); padding: 40px 0 96px; font-size: .9rem; }
 .footer__grid { display: grid; gap: 20px; }
-.footer__brand { color: var(--ink); font-weight: 600; font-size: 1.05rem; margin-bottom: 4px; }
+.footer__brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 600; font-size: 1.05rem; margin-bottom: 8px; }
 .footer__link { color: var(--brand-2); font-weight: 500; }
 .disclaimer { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--pale-line); font-size: .78rem; color: var(--muted); }
 .disclaimer p { margin-bottom: .6em; }
