@@ -11,7 +11,7 @@ const CONFIG = {
   phoneDisplay: "+91 99019 44159",
   // Google Maps link to the office (swap for the Google Business Profile "Share" link if you have it)
   mapUrl: "https://www.google.com/maps/search/?api=1&query=" +
-    encodeURIComponent("S & S Associates, No. 413, 1st D Main Road, 13th Cross, RPC Layout, Hampinagar, Vijayanagar, Bengaluru"),
+    encodeURIComponent("SS Associates, No. 413, 1st D Main Road, 13th Cross, RPC Layout, Hampinagar, Vijayanagar, Bengaluru"),
 };
 
 /* ========================================================= */
@@ -66,7 +66,7 @@ const T = {
     t_morning: "ಬೆಳಿಗ್ಗೆ",
     t_afternoon: "ಮಧ್ಯಾಹ್ನ",
     t_evening: "ಸಂಜೆ",
-    f_consent: "S & S Associates ನನಗೆ ಕಾಲ್ / WhatsApp ಮೂಲಕ ಸಂಪರ್ಕಿಸಲು ಒಪ್ಪಿಗೆ ನೀಡುತ್ತೇನೆ.",
+    f_consent: "SS Associates ನನಗೆ ಕಾಲ್ / WhatsApp ಮೂಲಕ ಸಂಪರ್ಕಿಸಲು ಒಪ್ಪಿಗೆ ನೀಡುತ್ತೇನೆ.",
     f_submit: "ಕಾಲ್‌ಬ್ಯಾಕ್ ಕೇಳಿ",
     f_sending: "ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ…",
     f_privacy: "ನಿಮ್ಮ ವಿವರಗಳನ್ನು ಕೇವಲ ನಿಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಲು ಮಾತ್ರ ಬಳಸುತ್ತೇವೆ.",
@@ -79,8 +79,8 @@ const T = {
     thanks_wa: "ಈಗಲೇ WhatsApp ಮಾಡಿ",
     f_tagline: "ಅಕೌಂಟಿಂಗ್, ಟ್ಯಾಕ್ಸ್, GST ಮತ್ತು ಹೌಸಿಂಗ್ ಲೋನ್ ಸೇವೆಗಳು",
     map: "ಮ್ಯಾಪ್‌ನಲ್ಲಿ ನೋಡಿ",
-    disc1: "*ಸಾಲ ಮಂಜೂರಾತಿಯು ಬ್ಯಾಂಕ್/ಸಾಲದಾತ ಸಂಸ್ಥೆಯ ಅರ್ಹತೆ, ಪರಿಶೀಲನೆ ಮತ್ತು ನಿಯಮಗಳಿಗೆ ಒಳಪಟ್ಟಿರುತ್ತದೆ. S & S Associates ಸಾಲ ಸಹಾಯಕ ಸಂಸ್ಥೆ, ಸಾಲದಾತರಲ್ಲ. ಬಡ್ಡಿ ದರ ಮತ್ತು ಪ್ರೊಸೆಸಿಂಗ್ ಸಮಯ ಬದಲಾಗಬಹುದು.",
-    disc2: "**S & S Associates ಯಾವುದೇ ಶುಲ್ಕ ವಿಧಿಸುವುದಿಲ್ಲ. ಬ್ಯಾಂಕ್ ಪ್ರೊಸೆಸಿಂಗ್ ಶುಲ್ಕ ಬ್ಯಾಂಕ್ ನಿಯಮದಂತೆ ಅನ್ವಯಿಸುತ್ತದೆ.",
+    disc1: "*ಸಾಲ ಮಂಜೂರಾತಿಯು ಬ್ಯಾಂಕ್/ಸಾಲದಾತ ಸಂಸ್ಥೆಯ ಅರ್ಹತೆ, ಪರಿಶೀಲನೆ ಮತ್ತು ನಿಯಮಗಳಿಗೆ ಒಳಪಟ್ಟಿರುತ್ತದೆ. SS Associates ಸಾಲ ಸಹಾಯಕ ಸಂಸ್ಥೆ, ಸಾಲದಾತರಲ್ಲ. ಬಡ್ಡಿ ದರ ಮತ್ತು ಪ್ರೊಸೆಸಿಂಗ್ ಸಮಯ ಬದಲಾಗಬಹುದು.",
+    disc2: "**SS Associates ಯಾವುದೇ ಶುಲ್ಕ ವಿಧಿಸುವುದಿಲ್ಲ. ಬ್ಯಾಂಕ್ ಪ್ರೊಸೆಸಿಂಗ್ ಶುಲ್ಕ ಬ್ಯಾಂಕ್ ನಿಯಮದಂತೆ ಅನ್ವಯಿಸುತ್ತದೆ.",
     wa_housing: "ನಮಸ್ಕಾರ, ನನಗೆ ಹೌಸಿಂಗ್ ಲೋನ್ ಬಗ್ಗೆ ಮಾಹಿತಿ ಬೇಕು.",
     wa_gst: "ನಮಸ್ಕಾರ, ನನಗೆ GST ನೋಂದಣಿ ಬಗ್ಗೆ ಮಾಹಿತಿ ಬೇಕು.",
     wa_general: "ನಮಸ್ಕಾರ, ನನಗೆ ಮಾಹಿತಿ ಬೇಕು.",
@@ -136,7 +136,7 @@ const T = {
     t_morning: "Morning",
     t_afternoon: "Afternoon",
     t_evening: "Evening",
-    f_consent: "I agree to be contacted by S & S Associates by call or WhatsApp.",
+    f_consent: "I agree to be contacted by SS Associates by call or WhatsApp.",
     f_submit: "Request callback",
     f_sending: "Sending…",
     f_privacy: "We use your details only to contact you about your enquiry.",
@@ -149,8 +149,8 @@ const T = {
     thanks_wa: "Message us on WhatsApp now",
     f_tagline: "Accounting, tax, GST and housing loan services",
     map: "View on map",
-    disc1: "*Loan approval is subject to the bank/lender's eligibility, verification and terms. S & S Associates is a loan facilitator, not a lender. Interest rates and processing time may vary.",
-    disc2: "**S & S Associates charges no fee. Bank processing fees apply as per the bank's rules.",
+    disc1: "*Loan approval is subject to the bank/lender's eligibility, verification and terms. SS Associates is a loan facilitator, not a lender. Interest rates and processing time may vary.",
+    disc2: "**SS Associates charges no fee. Bank processing fees apply as per the bank's rules.",
     wa_housing: "Hello, I'd like to know about housing loans.",
     wa_gst: "Hello, I'd like to know about GST registration.",
     wa_general: "Hello, I'd like some information.",
