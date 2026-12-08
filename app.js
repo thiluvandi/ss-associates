@@ -5,10 +5,10 @@ const CONFIG = {
   // Google Apps Script web-app URL (see README, step 1). Leave empty to test.
   sheetUrl: "https://script.google.com/macros/s/AKfycbycJ1DA8vuLzomNCMa1g_Jf7BB8GaWnW2xGcdVt3bT47FASYrbTqHRb0XL95RjLrSsi-w/exec",
   // WhatsApp number: country code + number, digits only. Example: "919876543210"
-  whatsapp: "919901944159",
+  whatsapp: "919243401669",
   // Phone number for the Call buttons. Example: "+919876543210"
-  phone: "+919901944159",
-  phoneDisplay: "+91 99019 44159",
+  phone: "+919243401669",
+  phoneDisplay: "+91 92434 01669",
   // Google Maps link to the office (swap for the Google Business Profile "Share" link if you have it)
   mapUrl: "https://www.google.com/maps/search/?api=1&query=" +
     encodeURIComponent("SS Associates, No. 413, 1st D Main Road, 13th Cross, RPC Layout, Hampinagar, Vijayanagar, Bengaluru"),
